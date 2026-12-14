@@ -9,8 +9,11 @@ Semua CSS, JavaScript, logo, QR bayaran dan ilustrasi portal sudah disertakan da
 URL Apps Script dan kontrak tindakan register, login, getParticipants dan verify dikekalkan daripada fail asal. Ujian setempat menggunakan respons tiruan sahaja; sambungan sebenar, simpanan resit dan penghantaran emel belum diuji.
 
 SEBELUM BUKA KEPADA PESERTA
-- Semak nombor akaun, nama penerima dan QR yang dibekalkan. Yuran masih belum diberikan; masukkan jumlah yuran sebelum membuka pendaftaran jika perlu.
+- Semak nombor akaun, nama penerima dan QR yang dibekalkan. Yuran telah ditetapkan RM50.00 seorang untuk keseluruhan 3 hari.
 - Semak sijil 6 jam kredit: jadual yang dinyatakan berjumlah 4.5 jam sesi live.
 - Pastikan Apps Script mengesahkan kebenaran admin pada getParticipants dan verify di pelayan; kod asal hanya menghantar kata laluan pada login, bukan kedua-dua tindakan tersebut. Lindungi data peserta dan resit. Jika backend memerlukan token sesi, frontend perlu diselaraskan dengan kontrak backend.
 - Uji pendaftaran percubaan, resit Google Drive, emel penerimaan, pengesahan dan pautan Telegram sebelum diterbitkan kepada umum.
 - Pratonton portal ialah ilustrasi struktur yang disemak, bukan screenshot langsung. Pautan demo membawa ke portal sebenar.
+
+
+Kemas kini: yuran workshop RM50.00 seorang untuk keseluruhan 3 hari.
